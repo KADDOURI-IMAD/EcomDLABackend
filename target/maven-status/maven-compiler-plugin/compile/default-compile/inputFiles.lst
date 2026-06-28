@@ -1,0 +1,14 @@
+/home/imad_kaddouri/Downloads/ecommerce-dummyjson-project/ecommerce-dummyjson/backend/src/main/java/com/example/ecommerce/EcommerceApplication.java
+/home/imad_kaddouri/Downloads/ecommerce-dummyjson-project/ecommerce-dummyjson/backend/src/main/java/com/example/ecommerce/controller/CorsConfig.java
+/home/imad_kaddouri/Downloads/ecommerce-dummyjson-project/ecommerce-dummyjson/backend/src/main/java/com/example/ecommerce/controller/OrderController.java
+/home/imad_kaddouri/Downloads/ecommerce-dummyjson-project/ecommerce-dummyjson/backend/src/main/java/com/example/ecommerce/controller/ProductController.java
+/home/imad_kaddouri/Downloads/ecommerce-dummyjson-project/ecommerce-dummyjson/backend/src/main/java/com/example/ecommerce/dto/CheckoutItem.java
+/home/imad_kaddouri/Downloads/ecommerce-dummyjson-project/ecommerce-dummyjson/backend/src/main/java/com/example/ecommerce/dto/CheckoutRequest.java
+/home/imad_kaddouri/Downloads/ecommerce-dummyjson-project/ecommerce-dummyjson/backend/src/main/java/com/example/ecommerce/dto/ProductDto.java
+/home/imad_kaddouri/Downloads/ecommerce-dummyjson-project/ecommerce-dummyjson/backend/src/main/java/com/example/ecommerce/dto/ProductResponse.java
+/home/imad_kaddouri/Downloads/ecommerce-dummyjson-project/ecommerce-dummyjson/backend/src/main/java/com/example/ecommerce/entity/Order.java
+/home/imad_kaddouri/Downloads/ecommerce-dummyjson-project/ecommerce-dummyjson/backend/src/main/java/com/example/ecommerce/entity/OrderItem.java
+/home/imad_kaddouri/Downloads/ecommerce-dummyjson-project/ecommerce-dummyjson/backend/src/main/java/com/example/ecommerce/entity/OrderStatus.java
+/home/imad_kaddouri/Downloads/ecommerce-dummyjson-project/ecommerce-dummyjson/backend/src/main/java/com/example/ecommerce/repository/OrderRepository.java
+/home/imad_kaddouri/Downloads/ecommerce-dummyjson-project/ecommerce-dummyjson/backend/src/main/java/com/example/ecommerce/service/DummyJsonService.java
+/home/imad_kaddouri/Downloads/ecommerce-dummyjson-project/ecommerce-dummyjson/backend/src/main/java/com/example/ecommerce/service/OrderService.java
